@@ -139,11 +139,11 @@ The application launches at `frmLogin` (with bidirectional navigation to `frmSig
 
 ### 5.1 SQL Schema Diagram
 
-![SQL Schema Diagram](docs/diagrams/sql-schema-diagram.jpg)
+![SQL Schema Diagram](https://github.com/tasnim-hasan-adib/ShebaHub-OOP2/blob/main/sql-schema-diagram.jpeg)
 
 ### 5.2 ER Diagram (Bonus)
 
-![ER Diagram](docs/diagrams/er-diagram.png)
+![ER Diagram](https://github.com/tasnim-hasan-adib/ShebaHub-OOP2/blob/main/er-diagram.jpeg)
 
 ### 5.3 Table Descriptions
 
@@ -177,62 +177,62 @@ See [database/schema.sql](https://www.google.com/search?q=database%2Fschema.sql)
 
 ### 7.1 Login Form
 
-![Login Form](docs/screenshots/01-login.png)
+![Login Form](https://github.com/tasnim-hasan-adib/ShebaHub-OOP2/blob/main/01-login.jpeg)
 
 ### 7.2 Sign Up Form (Validation State)
 
-![Sign Up Form](docs/screenshots/02-signup.png)
+![Sign Up Form](https://github.com/tasnim-hasan-adib/ShebaHub-OOP2/blob/main/02-signup.jpeg)
 
 ### 7.3 Super Admin Dashboard
 
-![Super Admin Dashboard](docs/screenshots/03-superadmin-dashboard.png)
+![Super Admin Dashboard](https://github.com/tasnim-hasan-adib/ShebaHub-OOP2/blob/main/03-superadmin-dashboard.jpeg)
 
 ### 7.4 Super Admin — Manage Providers
 
-![Super Admin Manage Providers](docs/screenshots/04-superadmin-manage-providers.png)
+![Super Admin Manage Providers](https://github.com/tasnim-hasan-adib/ShebaHub-OOP2/blob/main/04-superadmin-manage-providers.jpeg)
 
 ### 7.5 Super Admin — Platform Sales & Commission Report
 
-![Super Admin Sales and Commission](docs/screenshots/05-superadmin-sales-commission.png)
+![Super Admin Sales and Commission](https://github.com/tasnim-hasan-adib/ShebaHub-OOP2/blob/main/05-superadmin-sales-commission.jpeg)
 
 ### 7.6 Admin (Provider) Dashboard
 
-![Admin Provider Dashboard](docs/screenshots/06-admin-dashboard.png)
+![Admin Provider Dashboard](https://github.com/tasnim-hasan-adib/ShebaHub-OOP2/blob/main/06-admin-dashboard.jpeg)
 
 ### 7.7 Admin — Service CRUD (Validation State)
 
-![Admin Service CRUD](docs/screenshots/07-admin-service-crud.png)
+![Admin Service CRUD](https://github.com/tasnim-hasan-adib/ShebaHub-OOP2/blob/main/07-admin-service-crud.jpeg)
 
 ### 7.8 Admin — Open Jobs & Bidding Modal
 
-![Admin Open Jobs and Bidding](docs/screenshots/08-admin-open-jobs.png)
+![Admin Open Jobs and Bidding](https://github.com/tasnim-hasan-adib/ShebaHub-OOP2/blob/main/08-admin-open-jobs.jpg)
 
 ### 7.9 Admin — Earnings & Promotional Offers
 
-![Admin Earnings and Offers](docs/screenshots/09-admin-earnings-offers.png)
+![Admin Earnings and Offers](https://github.com/tasnim-hasan-adib/ShebaHub-OOP2/blob/main/09-admin-earnings-offers.jpg)
 
 ### 7.10 Customer — Home & Browse (Search + 4 Filters)
 
-![Customer Home and Browse](docs/screenshots/10-customer-home-browse.png)
+![Customer Home and Browse](https://github.com/tasnim-hasan-adib/ShebaHub-OOP2/blob/main/10-customer-home-browse.jpg)
 
 
 ### 7.11 Customer — Post Open Job & Accept Bid
 
-![Customer Post Open Job](docs/screenshots/11-customer-post-open-job.png)
+![Customer Post Open Job](https://github.com/tasnim-hasan-adib/ShebaHub-OOP2/blob/main/11-customer-post-open-job.jpg)
 
 
 ### 7.12 Customer — Service Details & Reviews
 
-![Customer Service Details and Reviews](docs/screenshots/12-customer-service-details-reviews.png)
+![Customer Service Details and Reviews](https://github.com/tasnim-hasan-adib/ShebaHub-OOP2/blob/main/12-customer-service-details-reviews.jpg)
 
 ### 7.13 Customer — Shopping Cart
 
-![Customer Cart](docs/screenshots/13-customer-cart.png)
+![Customer Cart](https://github.com/tasnim-hasan-adib/ShebaHub-OOP2/blob/main/13-customer-cart.jpg)
 
 
 ### 7.14 Customer — Checkout & Printable Invoice
 
-![Customer Checkout and Invoice](docs/screenshots/14-customer-checkout-invoice.png)
+![Customer Checkout and Invoice](https://github.com/tasnim-hasan-adib/ShebaHub-OOP2/blob/main/14-customer-checkout-invoice.jpg)
 
 
 ## 8. Technology Stack
