@@ -139,7 +139,7 @@ The application launches at `frmLogin` (with bidirectional navigation to `frmSig
 
 ### 5.1 SQL Schema Diagram
 
-![SQL Schema Diagram](docs/diagrams/sql-schema-diagram.png)
+![SQL Schema Diagram](<img width="2620" height="1853" alt="er-diagram" src="https://github.com/user-attachments/assets/5fdb1f2c-6bb6-4cc3-bbd9-4f67c2c4a30c" />)
 
 ### 5.2 ER Diagram (Bonus)
 
