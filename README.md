@@ -131,7 +131,7 @@ Every core entity is uniquely identified and interrelated: one `Users` record ow
 
 ## 4. UI Navigation Diagram
 
-![UI Navigation Diagram](<img width="2654" height="1659" alt="ui-navigation-diagram" src="https://github.com/user-attachments/assets/39dc550d-212c-4222-be35-5a7cd43d77f1" />)
+![UI Navigation Diagram]("C:\Users\Asus TUF Gaming\Downloads\ShebaHub_Complete_OneClick_Project\ShebaHub-Freelancers-OpenJobs-NET\docs\diagrams\ui-navigation-diagram.jpeg")
 
 The application launches at `frmLogin` (with bidirectional navigation to `frmSignUp` and an error modal on invalid credentials). Upon valid login, the **Check UserType** decision node routes the user into one of three color-coded workspaces: **Super Admin Dashboard** (Red), **Admin/Provider Dashboard** (Amber), or **Customer Home** (Emerald). Every child form supports `[Push]` / `[Back]` navigation, modal dialogs are denoted with dashed borders, and every dashboard includes a `[Logout -> Reset]` path back to `frmLogin`.
 
