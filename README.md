@@ -131,7 +131,7 @@ Every core entity is uniquely identified and interrelated: one `Users` record ow
 
 ## 4. UI Navigation Diagram
 
-![UI Navigation Diagram](<img width="2654" height="1659" alt="ui-navigation-diagram" src="https://github.com/user-attachments/assets/9131b961-d2a5-49d6-b9da-07ee6aa31277" />)
+![UI Navigation Diagram](<img width="2654" height="1659" alt="ui-navigation-diagram" src="https://github.com/user-attachments/assets/39dc550d-212c-4222-be35-5a7cd43d77f1" />)
 
 The application launches at `frmLogin` (with bidirectional navigation to `frmSignUp` and an error modal on invalid credentials). Upon valid login, the **Check UserType** decision node routes the user into one of three color-coded workspaces: **Super Admin Dashboard** (Red), **Admin/Provider Dashboard** (Amber), or **Customer Home** (Emerald). Every child form supports `[Push]` / `[Back]` navigation, modal dialogs are denoted with dashed borders, and every dashboard includes a `[Logout -> Reset]` path back to `frmLogin`.
 
@@ -139,7 +139,7 @@ The application launches at `frmLogin` (with bidirectional navigation to `frmSig
 
 ### 5.1 SQL Schema Diagram
 
-![SQL Schema Diagram](<img width="2620" height="1853" alt="er-diagram" src="https://github.com/user-attachments/assets/5fdb1f2c-6bb6-4cc3-bbd9-4f67c2c4a30c" />)
+![SQL Schema Diagram](docs/diagrams/sql-schema-diagram.jpg)
 
 ### 5.2 ER Diagram (Bonus)
 
