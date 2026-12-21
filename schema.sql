@@ -233,10 +233,9 @@ JOIN Services s ON c.ServiceId = s.ServiceId
 JOIN ServiceProviders sp ON s.ProviderId = sp.ProviderId
 WHERE c.CustomerId = 5;
 GO
--- End of schema.sql
+    
 GO
 BEGIN TRANSACTION;
--- This transaction is for order processing, not part of schema definition
     INSERT INTO Orders (CustomerId, TotalAmount, PlatformCommission, PaymentMethod, OrderStatus)
     VALUES (5, 2400.00, 240.00, 'bKash', 'Confirmed');
 
