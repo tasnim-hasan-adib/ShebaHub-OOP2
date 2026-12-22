@@ -23,6 +23,16 @@ namespace ShebaHub.UI
         private TextBox txtSearch, txtJobTitle, txtJobDesc, txtBudgetMin, txtBudgetMax, txtServiceAddr;
         private TextBox txtProfName, txtProfPhone, txtProfAddr;
         private ComboBox cmbCat, cmbPrice, cmbArea, cmbRating, cmbPayMethod, cmbJobCat, cmbJobArea, cmbProfArea;
+
+        private void lblKpiVal1_Click(object sender, EventArgs e)
+        {
+
+        }
+        private void btnNav5_Click(object sender, EventArgs e)
+        {
+
+        }
+
         private DateTimePicker dtpJobDate;
         private Label lblCartTotal, lblPayableTotal, lblInvoiceTitle, lblInvoiceMeta, lblGrandTotal;
         private decimal _currentCartTotal = 0;
