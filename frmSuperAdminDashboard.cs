@@ -18,6 +18,12 @@ namespace ShebaHub.UI
         private Label lblKpiRev, lblKpiComm, lblKpiPend, lblKpiLow, lblSalesSummary;
         private DataGridView dgvRecent, dgvProviders, dgvUsers, dgvSales, dgvLowRated, dgvCategories, dgvReviews;
         private TextBox txtSearchProv, txtCommRate, txtSearchUser, txtCatName, txtCatDesc;
+
+        private void lblKpiVal0_Click(object sender, EventArgs e)
+        {
+
+        }
+
         private ComboBox cmbStatusFilter, cmbUserTypeFilter, cmbRevFilter;
 
         public frmSuperAdminDashboard()
