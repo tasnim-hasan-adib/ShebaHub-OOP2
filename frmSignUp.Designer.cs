@@ -1,6 +1,6 @@
 namespace ShebaHub.UI
 {
-    partial class frmSignUp
+    public partial class frmSignUp
     {
         private System.ComponentModel.IContainer components = null;
         private System.Windows.Forms.Panel card;
