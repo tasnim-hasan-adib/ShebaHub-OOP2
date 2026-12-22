@@ -1,79 +1,76 @@
 using System;
 using System.Windows.Forms;
 using ShebaHub.BLL;
-using ShebaHub.Models;
+using ShebaHub.DAL;
 
 namespace ShebaHub.UI
 {
-    public partial class frmLogin : Form
+    public partial class frmSignUp : Form
     {
-        private readonly AuthService _authService = new AuthService();
+        private readonly UserRepository _repo = new UserRepository();
+        private readonly MarketplaceRepository _mktRepo = new MarketplaceRepository();
 
-        public frmLogin()
+        public frmSignUp()
         {
             InitializeComponent();
-        }
-
-        private void BtnDemoSA_Click(object sender, EventArgs e)
-        {
-            QuickLogin("superadmin@shebahub.bd", "hash_sa_123");
-        }
-
-        private void BtnDemoAdm_Click(object sender, EventArgs e)
-        {
-            QuickLogin("rafiq@dhakacool.bd", "hash_adm_101");
-        }
-
-        private void BtnDemoCus_Click(object sender, EventArgs e)
-        {
-            QuickLogin("tanvir@customer.bd", "hash_cus_201");
-        }
-
-        private void ChkShow_CheckedChanged(object sender, EventArgs e)
-        {
-            txtPassword.UseSystemPasswordChar = !chkShow.Checked;
-        }
-
-        private void BtnSignUp_Click(object sender, EventArgs e)
-        {
-            var signUp = new frmSignUp();
-            Hide();
-            signUp.FormClosed += (s2, e2) => Show();
-            signUp.Show();
-        }
-
-        private void QuickLogin(string email, string pass)
-        {
-            txtEmail.Text = email;
-            txtPassword.Text = pass;
-            BtnLogin_Click(this, EventArgs.Empty);
-        }
-
-        private void BtnLogin_Click(object sender, EventArgs e)
-        {
-            lblError.Text = "";
+            cmbRole.SelectedIndex = 0;
+            cmbArea.SelectedIndex = 0;
             try
             {
-                User user = _authService.Login(txtEmail.Text, txtPassword.Text);
-                Form nextForm;
-                if (user is SuperAdminUser sa)
-                    nextForm = new frmSuperAdminDashboard(sa);
-                else if (user is AdminUser adm)
-                    nextForm = new frmAdminDashboard(adm);
-                else
-                    nextForm = new frmCustomerHome((CustomerUser)user);
+                cmbCategory.DisplayMember = "CategoryName";
+                cmbCategory.ValueMember = "CategoryId";
+                cmbCategory.DataSource = _mktRepo.GetCategories();
+            }
+            catch { }
+        }
 
-                Hide();
-                nextForm.FormClosed += (s, args) =>
-                {
-                    txtPassword.Clear();
-                    Show();
-                };
-                nextForm.Show();
+        private void BtnBack_Click(object sender, EventArgs e)
+        {
+            Close();
+        }
+
+        private void CmbRole_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            bool isAdmin = cmbRole.SelectedItem?.ToString() == "Admin";
+            txtBizName.Enabled = isAdmin;
+            cmbCategory.Enabled = isAdmin;
+        }
+
+        private void BtnRegister_Click(object sender, EventArgs e)
+        {
+            lblValidation.Text = "";
+            if (string.IsNullOrWhiteSpace(txtName.Text) || string.IsNullOrWhiteSpace(txtPhone.Text) || string.IsNullOrWhiteSpace(txtAddress.Text))
+            {
+                lblValidation.Text = "All required fields (*) must be filled.";
+                return;
+            }
+            if (!AuthService.IsValidEmail(txtEmail.Text))
+            {
+                lblValidation.Text = "Please enter a valid email address (e.g. name@domain.com).";
+                return;
+            }
+            if (!AuthService.IsValidPassword(txtPass.Text))
+            {
+                lblValidation.Text = "Password must be at least 6 characters long.";
+                return;
+            }
+
+            try
+            {
+                string role = cmbRole.SelectedItem.ToString();
+                int catId = cmbCategory.SelectedValue != null ? Convert.ToInt32(cmbCategory.SelectedValue) : 1;
+                _repo.RegisterUser(txtName.Text.Trim(), txtEmail.Text.Trim(), txtPass.Text, txtPhone.Text.Trim(),
+                    txtAddress.Text.Trim(), cmbArea.SelectedItem.ToString(), role, txtBizName.Text.Trim(), catId);
+
+                string msg = role == "Admin"
+                    ? "Provider account created! Status is 'Pending' until approved by Super Admin."
+                    : "Customer account created! You can now log in.";
+                MessageBox.Show(msg, "Registration Successful", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                Close();
             }
             catch (Exception ex)
             {
-                lblError.Text = ex.Message;
+                lblValidation.Text = "Error: " + ex.Message;
             }
         }
     }
