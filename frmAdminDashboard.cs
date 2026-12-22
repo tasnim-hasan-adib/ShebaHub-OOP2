@@ -19,6 +19,37 @@ namespace ShebaHub.UI
         private Label lblGrossSales, lblPlatformFee, lblNetEarn, lblRevSummary;
         private DataGridView dgvDashSvc, dgvServices, dgvOpenJobs, dgvMyBids, dgvSlots, dgvEarnings, dgvOffers, dgvReviews;
         private TextBox txtSvcTitle, txtSvcPrice, txtSvcSlots, txtSvcDesc;
+
+        private void lblKpiVal2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnNav2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnNav6_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void kpiCard2_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void lblRoleBadge_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnNav1_Click(object sender, EventArgs e)
+        {
+
+        }
+
         private TextBox txtSlotQty, txtSlotMin, txtProfName, txtProfBiz, txtProfPhone, txtProfAddr;
         private ComboBox cmbCat, cmbJobAreaFilter, cmbProfArea;
 
@@ -29,6 +60,7 @@ namespace ShebaHub.UI
 
         public frmAdminDashboard(AdminUser user)
         {
+            InitializeComponent();
             _user = user;
             Text = $"ShebaHub (.NET Framework 4.8) — {_user.BusinessName}";
             Size = new Size(1200, 740);
@@ -36,7 +68,6 @@ namespace ShebaHub.UI
             BackColor = UiTheme.PageBg;
             DoubleBuffered = true;
             MinimumSize = new Size(880, 560);
-            InitializeComponent();
             Controls.Clear();
             BuildUi();
             LoadData();
